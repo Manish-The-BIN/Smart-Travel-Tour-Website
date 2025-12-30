@@ -40,4 +40,4 @@ The project includes three main database tables:
 - 🌎 **International Travel Planning**: Expand the platform to offer **international** tour packages, including flight bookings, visa information, and multi-country itineraries.  
 
 ## 🌐 Live Project & Repository
-- **GitHub Repository**: [🔗 GitHub Link](https://manish-the-bin.github.io/Travel-Tour-Website)  
+- **GitHub Repository**: [🔗 GitHub Link](https://manish-the-bin.github.io/Smart-Travel-Tour-Website)  
